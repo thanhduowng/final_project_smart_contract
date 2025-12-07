@@ -1,0 +1,11 @@
+[package]
+name = "pnk_lotery"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+Iota = { git = "https://github.com/iotaledger/iota.git", subdir = "crates/iota-framework/packages/iota-framework", rev = "devnet" }
+
+[addresses]
+pnk_lotery = "0x0"
+

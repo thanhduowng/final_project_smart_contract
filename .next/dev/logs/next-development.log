@@ -1,0 +1,128 @@
+[00:00:00.914] Server  LOG      ✓ Ready in 679ms
+[00:00:05.731] Server  LOG      ○ Compiling / ...
+[00:00:08.282] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:16.417] Browser LOG     🎫 Tạo vé số...
+[00:00:16.417] Browser LOG     🎰 Số winning: 772618
+[00:00:16.417] Browser LOG     🎯 Object ID hiện tại: null
+[00:00:16.417] Browser LOG     📝 Tạo lottery + ticket lần đầu...
+[00:00:25.728] Browser LOG     Object fields structure: {
+  "id": {
+    "id": "0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58"
+  },
+  "owner": "0xa26d86caa221495ea956c852dc7e9ced71c86c23006bcf7e0a95bbbd51c6a501",
+  "prize_pool": "0",
+  "total_plays": "1",
+  "total_wins": "0",
+  "winning_number": "772618"
+}
+[00:00:25.728] Browser LOG     Object fields structure: {
+  "id": {
+    "id": "0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58"
+  },
+  "owner": "0xa26d86caa221495ea956c852dc7e9ced71c86c23006bcf7e0a95bbbd51c6a501",
+  "prize_pool": "0",
+  "total_plays": "1",
+  "total_wins": "0",
+  "winning_number": "772618"
+}
+[00:00:26.459] Browser LOG     ✅ Kết quả: {"lotteryId":"0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58","ticketId":"0xf1a2a9be994fc115dfc1a3a957ae2be1a25f7e4c436511cc10fdaa03d7355da4"}
+[00:00:26.459] Browser LOG     Object fields structure: {
+  "id": {
+    "id": "0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58"
+  },
+  "owner": "0xa26d86caa221495ea956c852dc7e9ced71c86c23006bcf7e0a95bbbd51c6a501",
+  "prize_pool": "0",
+  "total_plays": "1",
+  "total_wins": "0",
+  "winning_number": "772618"
+}
+[00:00:26.459] Browser LOG     Object fields structure: {
+  "id": {
+    "id": "0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58"
+  },
+  "owner": "0xa26d86caa221495ea956c852dc7e9ced71c86c23006bcf7e0a95bbbd51c6a501",
+  "prize_pool": "0",
+  "total_plays": "1",
+  "total_wins": "0",
+  "winning_number": "772618"
+}
+[00:00:27.488] Browser LOG     Object fields structure: {
+  "id": {
+    "id": "0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58"
+  },
+  "owner": "0xa26d86caa221495ea956c852dc7e9ced71c86c23006bcf7e0a95bbbd51c6a501",
+  "prize_pool": "0",
+  "total_plays": "1",
+  "total_wins": "0",
+  "winning_number": "772618"
+}
+[00:00:27.489] Browser LOG     Object fields structure: {
+  "id": {
+    "id": "0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58"
+  },
+  "owner": "0xa26d86caa221495ea956c852dc7e9ced71c86c23006bcf7e0a95bbbd51c6a501",
+  "prize_pool": "0",
+  "total_plays": "1",
+  "total_wins": "0",
+  "winning_number": "772618"
+}
+[00:00:27.489] Browser LOG     Object fields structure: {
+  "id": {
+    "id": "0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58"
+  },
+  "owner": "0xa26d86caa221495ea956c852dc7e9ced71c86c23006bcf7e0a95bbbd51c6a501",
+  "prize_pool": "0",
+  "total_plays": "1",
+  "total_wins": "0",
+  "winning_number": "772618"
+}
+[00:00:27.489] Browser LOG     Object fields structure: {
+  "id": {
+    "id": "0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58"
+  },
+  "owner": "0xa26d86caa221495ea956c852dc7e9ced71c86c23006bcf7e0a95bbbd51c6a501",
+  "prize_pool": "0",
+  "total_plays": "1",
+  "total_wins": "0",
+  "winning_number": "772618"
+}
+[00:00:38.208] Browser LOG     Object fields structure: {
+  "id": {
+    "id": "0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58"
+  },
+  "owner": "0xa26d86caa221495ea956c852dc7e9ced71c86c23006bcf7e0a95bbbd51c6a501",
+  "prize_pool": "0",
+  "total_plays": "1",
+  "total_wins": "0",
+  "winning_number": "772618"
+}
+[00:00:38.208] Browser LOG     Object fields structure: {
+  "id": {
+    "id": "0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58"
+  },
+  "owner": "0xa26d86caa221495ea956c852dc7e9ced71c86c23006bcf7e0a95bbbd51c6a501",
+  "prize_pool": "0",
+  "total_plays": "1",
+  "total_wins": "0",
+  "winning_number": "772618"
+}
+[00:00:39.164] Browser LOG     Object fields structure: {
+  "id": {
+    "id": "0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58"
+  },
+  "owner": "0xa26d86caa221495ea956c852dc7e9ced71c86c23006bcf7e0a95bbbd51c6a501",
+  "prize_pool": "0",
+  "total_plays": "1",
+  "total_wins": "1",
+  "winning_number": "772618"
+}
+[00:00:39.164] Browser LOG     Object fields structure: {
+  "id": {
+    "id": "0x3f9c40c35439b11aa0d4053c5b9607aa4965be590a257d235ce9ec2003273f58"
+  },
+  "owner": "0xa26d86caa221495ea956c852dc7e9ced71c86c23006bcf7e0a95bbbd51c6a501",
+  "prize_pool": "0",
+  "total_plays": "1",
+  "total_wins": "1",
+  "winning_number": "772618"
+}
